@@ -1,10 +1,10 @@
 class Solution:
     def singleNumber(self, nums: list[int]) -> int:
         n=len(nums)
-        nums=sorted(nums)
-        for i in range(1,n,3):
-            if nums[i-1]!=nums[i]:
-                return nums[i-1]
-        return nums[n-1]
+        ones,twos=0,0
+        for i in range(n):
+            ones=(ones^nums[i]) & ~twos
+            twos=(twos^nums[i]) & ~ones
+        return ones
 
         
