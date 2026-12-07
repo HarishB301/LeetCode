@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Math
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/HarishB301/LeetCode/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/HarishB301/LeetCode/tree/master/0043-multiply-strings) |
 | [0050-powx-n](https://github.com/HarishB301/LeetCode/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/HarishB301/LeetCode/tree/master/0062-unique-paths) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/HarishB301/LeetCode/tree/master/0029-divide-two-integers) |
 | [0078-subsets](https://github.com/HarishB301/LeetCode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/HarishB301/LeetCode/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/HarishB301/LeetCode/tree/master/0136-single-number) |
