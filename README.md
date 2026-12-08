@@ -138,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2595-number-of-even-and-odd-bits](https://github.com/HarishB301/LeetCode/tree/master/2595-number-of-even-and-odd-bits) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/HarishB301/LeetCode/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 | [2917-find-the-k-or-of-an-array](https://github.com/HarishB301/LeetCode/tree/master/2917-find-the-k-or-of-an-array) |
+| [3226-number-of-bit-changes-to-make-two-integers-equal](https://github.com/HarishB301/LeetCode/tree/master/3226-number-of-bit-changes-to-make-two-integers-equal) |
 ## Recursion
 |  |
 | ------- |
