@@ -1,6 +1,6 @@
 class Solution:
     def numSteps(self, s: str) -> int:
-        N=self.BinaryToNum(s)
+        N=int(s,2)
         if N==1:
             return 0
         
@@ -14,12 +14,4 @@ class Solution:
         return cnt
 
 
-    def BinaryToNum(self,s:str)->int:
-        len1=len(s)-1
-        pow=0
-        num=0
-        for i in range(len1,-1,-1):
-            num=num+(int(s[i])*(1<<pow))
-            pow+=1
-        return num
-        
+  
