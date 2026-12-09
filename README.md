@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0017-letter-combinations-of-a-phone-number](https://github.com/HarishB301/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0043-multiply-strings](https://github.com/HarishB301/LeetCode/tree/master/0043-multiply-strings) |
 | [0044-wildcard-matching](https://github.com/HarishB301/LeetCode/tree/master/0044-wildcard-matching) |
+| [0067-add-binary](https://github.com/HarishB301/LeetCode/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/HarishB301/LeetCode/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/HarishB301/LeetCode/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/HarishB301/LeetCode/tree/master/0125-valid-palindrome) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0043-multiply-strings](https://github.com/HarishB301/LeetCode/tree/master/0043-multiply-strings) |
 | [0050-powx-n](https://github.com/HarishB301/LeetCode/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/HarishB301/LeetCode/tree/master/0062-unique-paths) |
+| [0067-add-binary](https://github.com/HarishB301/LeetCode/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/HarishB301/LeetCode/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/HarishB301/LeetCode/tree/master/0168-excel-sheet-column-title) |
 | [0231-power-of-two](https://github.com/HarishB301/LeetCode/tree/master/0231-power-of-two) |
@@ -117,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/HarishB301/LeetCode/tree/master/0029-divide-two-integers) |
+| [0067-add-binary](https://github.com/HarishB301/LeetCode/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/HarishB301/LeetCode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/HarishB301/LeetCode/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/HarishB301/LeetCode/tree/master/0136-single-number) |
@@ -307,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/HarishB301/LeetCode/tree/master/0043-multiply-strings) |
+| [0067-add-binary](https://github.com/HarishB301/LeetCode/tree/master/0067-add-binary) |
 | [0682-baseball-game](https://github.com/HarishB301/LeetCode/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/HarishB301/LeetCode/tree/master/0844-backspace-string-compare) |
 | [0946-validate-stack-sequences](https://github.com/HarishB301/LeetCode/tree/master/0946-validate-stack-sequences) |
