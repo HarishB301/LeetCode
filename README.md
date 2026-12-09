@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2595-number-of-even-and-odd-bits](https://github.com/HarishB301/LeetCode/tree/master/2595-number-of-even-and-odd-bits) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/HarishB301/LeetCode/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 | [2917-find-the-k-or-of-an-array](https://github.com/HarishB301/LeetCode/tree/master/2917-find-the-k-or-of-an-array) |
+| [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/HarishB301/LeetCode/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
 | [3226-number-of-bit-changes-to-make-two-integers-equal](https://github.com/HarishB301/LeetCode/tree/master/3226-number-of-bit-changes-to-make-two-integers-equal) |
 ## Recursion
 |  |
@@ -266,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/HarishB301/LeetCode/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 | [2917-find-the-k-or-of-an-array](https://github.com/HarishB301/LeetCode/tree/master/2917-find-the-k-or-of-an-array) |
 | [2951-find-the-peaks](https://github.com/HarishB301/LeetCode/tree/master/2951-find-the-peaks) |
+| [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/HarishB301/LeetCode/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/HarishB301/LeetCode/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/HarishB301/LeetCode/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Binary Search
