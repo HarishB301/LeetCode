@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/HarishB301/LeetCode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/HarishB301/LeetCode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/HarishB301/LeetCode/tree/master/2024-maximize-the-confusion-of-an-exam) |
+| [2810-faulty-keyboard](https://github.com/HarishB301/LeetCode/tree/master/2810-faulty-keyboard) |
 | [3110-score-of-a-string](https://github.com/HarishB301/LeetCode/tree/master/3110-score-of-a-string) |
 ## Hash Table
 |  |
@@ -336,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/HarishB301/LeetCode/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [1929-concatenation-of-array](https://github.com/HarishB301/LeetCode/tree/master/1929-concatenation-of-array) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/HarishB301/LeetCode/tree/master/2221-find-triangular-sum-of-an-array) |
+| [2810-faulty-keyboard](https://github.com/HarishB301/LeetCode/tree/master/2810-faulty-keyboard) |
 ## Backtracking
 |  |
 | ------- |
