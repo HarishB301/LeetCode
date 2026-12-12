@@ -1,20 +1,13 @@
 class Solution {
     public String finalString(String s) {
-        String res="";
-
-        for(int i=0;i<s.length();i++){
-            if(s.charAt(i)=='i'){
-                  res=reverse(res);
-            }else{
-                res+=s.charAt(i);
-            }
+       StringBuilder st=new StringBuilder();
+       for(char ch:s.toCharArray()){
+        if(ch=='i'){
+            st.reverse();
+        }else{
+            st.append(ch);
         }
-        return res;
-        
-    }
-
-    public String reverse(String s){
-        StringBuilder st=new StringBuilder(s);
-        return st.reverse().toString();
+       }
+       return st.toString();
     }
 }
