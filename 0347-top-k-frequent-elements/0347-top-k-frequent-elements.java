@@ -17,11 +17,7 @@ class Solution {
         });
         int arr[]=new int[k];
         for(int num:nums){
-            if(!map.containsKey(num)){
-                map.put(num,1);
-            }else{
-                map.put(num,map.get(num)+1);
-            }
+          map.put(num,map.getOrDefault(num,0)+1);
         }
         for(Map.Entry<Integer,Integer> entry:map.entrySet()){
             q.offer(new Pair(entry.getKey(),entry.getValue()));
