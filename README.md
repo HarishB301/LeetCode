@@ -296,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1695-maximum-erasure-value](https://github.com/HarishB301/LeetCode/tree/master/1695-maximum-erasure-value) |
 | [1732-find-the-highest-altitude](https://github.com/HarishB301/LeetCode/tree/master/1732-find-the-highest-altitude) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/HarishB301/LeetCode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+| [1779-find-nearest-point-that-has-the-same-x-or-y-coordinate](https://github.com/HarishB301/LeetCode/tree/master/1779-find-nearest-point-that-has-the-same-x-or-y-coordinate) |
 | [1901-find-a-peak-element-ii](https://github.com/HarishB301/LeetCode/tree/master/1901-find-a-peak-element-ii) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/HarishB301/LeetCode/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1929-concatenation-of-array](https://github.com/HarishB301/LeetCode/tree/master/1929-concatenation-of-array) |
