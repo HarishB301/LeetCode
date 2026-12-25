@@ -1,35 +1,32 @@
 class Solution {
 
-    class Pair {
+    class Pair{
         int num;
-        int diff;
-
-        public Pair(int num, int diff) {
-            this.num = num;
-            this.diff = diff;
+        int idx;
+        public Pair(int n,int i){
+            this.num=n;
+            this.idx=i;
         }
     }
-
     public List<Integer> findClosestElements(int[] arr, int k, int x) {
-        PriorityQueue<Pair> q = new PriorityQueue<>((a, b) -> {
-            if (a.diff != b.diff) {
-                return Integer.compare(b.diff, a.diff);
-            }
-            return Integer.compare(b.num, a.num);
-        });
+        List<Integer> list = new ArrayList<>();
 
-        for (int num : arr) {
-            q.offer(new Pair(num, Math.abs(num - x)));
-            if (q.size() > k) {
-                q.poll(); 
+        PriorityQueue<Pair> q=new PriorityQueue<>((a,b)->{
+            if(a.idx!=b.idx){
+                return Integer.compare(b.idx,a.idx);
+            }
+            return Integer.compare(b.num,a.num);
+        });
+        for(int i=0;i<arr.length;i++){
+            q.add(new Pair(arr[i],Math.abs(arr[i]-x)));
+            if(q.size()>k){
+                q.poll();
             }
         }
 
-        List<Integer> list = new ArrayList<>();
-        while (!q.isEmpty()) {
+        while(!q.isEmpty()){
             list.add(q.poll().num);
         }
-
         Collections.sort(list);
         return list;
     }
