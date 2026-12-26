@@ -1,18 +1,13 @@
 class Solution {
     public int firstUniqChar(String s) {
-       int[] arr=new int[26];
+       int ans=Integer.MAX_VALUE;
 
-       for(int i=0;i<s.length();i++){
-         arr[s.charAt(i)-'a']++;
-       }
-    
-        for(int i=0;i<s.length();i++){
-           if(arr[s.charAt(i)-'a']==1){
-            return i;
+       for(char c='a';c<='z';c++){
+           int index=s.indexOf(c);
+           if(index!=-1 && index==s.lastIndexOf(c)){
+              ans=Math.min(index,ans);
            }
-        }
-
-        return -1;
-
+       }
+       return ans==Integer.MAX_VALUE ? -1 :ans;
     }
 }
