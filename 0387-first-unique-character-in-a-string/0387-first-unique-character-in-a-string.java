@@ -1,19 +1,18 @@
 class Solution {
     public int firstUniqChar(String s) {
-        Map<Character, Integer> map = new LinkedHashMap<>();
+       int[] arr=new int[128];
 
-        for (char ch : s.toCharArray()) {
-            if (map.containsKey(ch)) {
-                map.put(ch, map.get(ch) + 1);
-            } else {
-                map.put(ch, 1);
-            }
+       for(int i=0;i<s.length();i++){
+         arr[s.charAt(i)-'0']++;
+       }
+    
+        for(int i=0;i<s.length();i++){
+           if(arr[s.charAt(i)-'0']==1){
+            return i;
+           }
         }
-        for (Map.Entry<Character, Integer> e : map.entrySet()) {
-             if (e.getValue() == 1) {
-                return s.indexOf(e.getKey());
-            }
-        }
+
         return -1;
+
     }
 }
