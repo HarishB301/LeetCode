@@ -1,13 +1,13 @@
 class Solution {
     public int firstUniqChar(String s) {
-       int[] arr=new int[128];
+       int[] arr=new int[26];
 
        for(int i=0;i<s.length();i++){
-         arr[s.charAt(i)-'0']++;
+         arr[s.charAt(i)-'a']++;
        }
     
         for(int i=0;i<s.length();i++){
-           if(arr[s.charAt(i)-'0']==1){
+           if(arr[s.charAt(i)-'a']==1){
             return i;
            }
         }
