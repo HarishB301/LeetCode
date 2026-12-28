@@ -25,10 +25,15 @@ class Solution {
     }
 
     public int count(int[] arr){
-        int cnt=0;
-        for(int i=0;i<arr.length;i++){
-            if(arr[i]==1) cnt+=1;
+        int i=0,j=arr.length-1;
+        while(i<=j){
+            int mid=i+((j-i)>>1);
+            if(arr[mid]==1){
+                i=mid+1;
+            }else{
+                j=mid-1;
+            }
         }
-        return cnt;
+        return i;
     }
 }
