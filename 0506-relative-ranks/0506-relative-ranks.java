@@ -1,28 +1,32 @@
 class Solution {
+    class Pair{
+        int val;
+        int index;
+        public Pair(int v,int i){
+            this.val=v;
+            this.index=i;
+        }
+    }
     public String[] findRelativeRanks(int[] score) {
         String[] str=new String[score.length];
-        PriorityQueue<Integer> q=new PriorityQueue<>((a,b)->Integer.compare(b,a)); 
-        Map<Integer,String> map=new LinkedHashMap<>();
-        for(int num:score){
-            q.offer(num);
+        PriorityQueue<Pair> q=new PriorityQueue<>((a,b)->Integer.compare(b.val,a.val)); 
+        for(int h=0;h<score.length;h++){
+            q.offer(new Pair(score[h],h));
         }
-        int i=0;
+        int i=1;
         while(!q.isEmpty()){
-            int num=q.poll();
-            if(i==0){
-                map.put(num,"Gold Medal");
-            }else if(i==1){
-                map.put(num,"Silver Medal");
+            int ind=q.poll().index;
+            if(i==1){
+                str[ind]="Gold Medal";
             }else if(i==2){
-                map.put(num,"Bronze Medal");
+                str[ind]="Silver Medal";
+            }else if(i==3){
+                str[ind]="Bronze Medal";
             }else{
-                String s=String.valueOf(i+1);
-                map.put(num,s);
+                String s=String.valueOf(i);
+                str[ind]=s;
             }
             i++;
-        }
-        for(int k=0;k<score.length;k++){
-            str[k]=map.get(score[k]);
         }
         return str;
 
