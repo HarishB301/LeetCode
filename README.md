@@ -330,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/HarishB301/LeetCode/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 | [2917-find-the-k-or-of-an-array](https://github.com/HarishB301/LeetCode/tree/master/2917-find-the-k-or-of-an-array) |
 | [2951-find-the-peaks](https://github.com/HarishB301/LeetCode/tree/master/2951-find-the-peaks) |
+| [2974-minimum-number-game](https://github.com/HarishB301/LeetCode/tree/master/2974-minimum-number-game) |
 | [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/HarishB301/LeetCode/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/HarishB301/LeetCode/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/HarishB301/LeetCode/tree/master/3898-find-the-degree-of-each-vertex) |
@@ -392,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2169-count-operations-to-obtain-zero](https://github.com/HarishB301/LeetCode/tree/master/2169-count-operations-to-obtain-zero) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/HarishB301/LeetCode/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2810-faulty-keyboard](https://github.com/HarishB301/LeetCode/tree/master/2810-faulty-keyboard) |
+| [2974-minimum-number-game](https://github.com/HarishB301/LeetCode/tree/master/2974-minimum-number-game) |
 ## Backtracking
 |  |
 | ------- |
@@ -545,6 +547,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2089-find-target-indices-after-sorting-array](https://github.com/HarishB301/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/HarishB301/LeetCode/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2418-sort-the-people](https://github.com/HarishB301/LeetCode/tree/master/2418-sort-the-people) |
+| [2974-minimum-number-game](https://github.com/HarishB301/LeetCode/tree/master/2974-minimum-number-game) |
 ## Counting
 |  |
 | ------- |
@@ -574,6 +577,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/HarishB301/LeetCode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/HarishB301/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/HarishB301/LeetCode/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
+| [2974-minimum-number-game](https://github.com/HarishB301/LeetCode/tree/master/2974-minimum-number-game) |
 ## Monotonic Queue
 |  |
 | ------- |
