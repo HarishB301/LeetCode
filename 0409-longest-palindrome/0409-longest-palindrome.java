@@ -6,11 +6,11 @@ class Solution {
         }
         int length=0;
         boolean bool=false;
-        for(Map.Entry<Character,Integer> e:map.entrySet()){
-            if((e.getValue()&1)==0){
-                length+=e.getValue();
+        for(int cnt:map.values()){
+            if((cnt&1)==0){
+                length+=cnt;
             }else{
-                length+=e.getValue()-1;
+                length+=cnt-1;
                 bool=true;
             }
         }
